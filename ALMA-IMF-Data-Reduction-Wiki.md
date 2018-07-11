@@ -1,3 +1,9 @@
-This is the place to post anything related to data reduction.
+This is the link to the weblogs collected by Adam:
+* [Source_band_config](http://www.aoc.nrao.edu/~aginsbur/alma-imf-weblogs/humanreadable/)
+* [List](http://www.aoc.nrao.edu/~aginsbur/alma-imf-weblogs/)
+
+List of things to check
+
+List of issues:
 
 * [Bandpass amplitude drop issue](https://github.com/ALMA-IMF/reduction/wiki/Bandpass-amplitude-loss)
