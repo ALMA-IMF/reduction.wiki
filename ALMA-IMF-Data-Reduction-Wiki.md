@@ -2,7 +2,7 @@ This is the link to the weblogs collected by Adam:
 * [Source_band_config](http://www.aoc.nrao.edu/~aginsbur/alma-imf-weblogs/humanreadable/)
 * [List](http://www.aoc.nrao.edu/~aginsbur/alma-imf-weblogs/)
 
-List of things to check
+[List of things to check](https://github.com/ALMA-IMF/reduction/wiki/Items-to-check-carefully-in-the-weblog)
 
 List of issues:
 
