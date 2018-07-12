@@ -7,6 +7,8 @@ This is the link to the weblogs collected by Adam:
 List of issues:
 
 * [Bandpass amplitude drop issue](https://github.com/ALMA-IMF/reduction/wiki/Bandpass-amplitude-loss)
+* Tsys issues
+* Atmospheric line issues
 
 Imaging:
 * Band 3: for continuum use only spw 18,20,22 (7m data), and similarly spw 27,29,31 (12m data)
