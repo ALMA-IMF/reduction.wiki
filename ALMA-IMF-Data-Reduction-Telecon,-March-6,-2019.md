@@ -12,3 +12,4 @@ Agenda:
 
 1. TP baseline issues (Patricio)
 
+1. Continuum subtraction (Jordan)
