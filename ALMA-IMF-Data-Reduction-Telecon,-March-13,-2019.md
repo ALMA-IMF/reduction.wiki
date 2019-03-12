@@ -1,3 +1,5 @@
+# Agenda
+
 1. Imaging update
   * add your images to the google document
   * go over fields that have been imaged, especially those that weren't covered last week
@@ -11,7 +13,7 @@
 
 
 
-Notes on reproducibility:
+## Notes on reproducibility
 In order to ensure that we can track exactly what `clean` parameters are used for any given image, we will use CASA's history appending capability to write those parameters to the headers of images. For example, this snippet shows how to add history information to a given image using CASA's image analysis (`ia`) tool:
 
 ```
