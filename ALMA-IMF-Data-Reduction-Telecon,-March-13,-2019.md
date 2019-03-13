@@ -15,6 +15,7 @@
 
 
 ## Notes on reproducibility
+# EDIT/ALERT: this doesn't actually work because `tclean.parameters` doesn't store everything. 
 In order to ensure that we can track exactly what `clean` parameters are used for any given image, we will use CASA's history appending capability to write those parameters to the headers of images. For example, this snippet shows how to add history information to a given image using CASA's image analysis (`ia`) tool:
 
 ```
