@@ -1,7 +1,7 @@
 Agenda:
 
 1. Describe 1-month goals (5 min)
-2. Summary of current status (1 min per person).  Say whether you have imaged the field and sent the data and whether you have updated the spreadsheet appropriately.  Please post images and/or links to the FITS data in the google doc.
+2. Summary of current status (1 min per person).  Say whether you have imaged the field and sent the data and whether you have updated the spreadsheet appropriately.  Please post images and/or links to the FITS data in the google doc, and please use a [perceptually uniform colormap](https://bids.github.io/colormap/) (i.e., not rainbow).
  * Timea: G327 3mm
  * Ana: G327 1mm
  * Nichol: G328 3mm
