@@ -15,6 +15,7 @@ Agenda:
  * Ken: G8.67 3mm
  * Natsuko: G8.67 1mm
  * Adam: W51-E and W51-IRS2
+3. Issues with mosaic cleaning raised by Ana
 3. Walk through [imaging instructions](https://github.com/ALMA-IMF/reduction/blob/master/reduction/Imaging_instructions.txt) (15 min)
 4. If time allows, walk through [self calibration instructions](https://github.com/ALMA-IMF/notebooks/blob/master/SelfCal_Instructions_Examination.ipynb)
 5. Discussion of imaging issues related to specific images.
