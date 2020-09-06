@@ -38,3 +38,51 @@ This one is more of a problem as it comes from a conflict between an on-disk mod
 ```
    "2020-09-04 20:12:51\tSEVERE\ttclean::MPIInterfaceCore::check_job::@c4a-s3:MPIClient+\tRuntimeError: Invalid Image Parameter set : Model /orange/adamginsburg/ALMA_IMF/2017.1.01355.L/imaging_results/W51-E_B6_spw6_12M_spw6.workdirectory/W51-E_B6_spw6_12M_spw6.n1.model exists, but a starting model of imaging_results/W51-E_B6_spw6_12M_spw6.contcube.model is also being requested. Please either reset startmodel='' to use what already exists, or delete /orange/adamginsburg/ALMA_IMF/2017.1.01355.L/imaging_results/W51-E_B6_spw6_12M_spw6.workdirectory/W51-E_B6_spw6_12M_spw6.n1.model so that it uses the new model specified in startmodel.\n",
 ```
+
+This seems unlikely.  The filesystem has many TB free:
+```
+   '2020-08-29 03:27:23\tSEVERE\ttclean::task_tclean::@c40b-s1:MPIClient+\tRuntimeError: Error in Weighting : 2020-08-29 03:27:22\tSEVERE\tMPICommandServer::command_request_handler_service::AppInfo::workDirectory(uInt)::MPIServer-1 (file ../../casa/System/AppInfo.cc, line 109)\tNo work directory with at least 3MB free can be found.\n',
+```
+
+Why would an internal t/f mask copying operation fail?
+```
+'2020-08-27 23:20:03\tSEVERE\ttclean::MPICommandClient::command_response_handler_service::@c34a-s3:MPIClient+\tRuntimeError: Restoration Error  : Error in copying internal T/F mask : Invalid Table operation: SetupNewTable /orange/adamginsburg/ALMA_IMF/2017.1.01355.L/imaging_results/W43-MM2_B6_spw1_12M_spw1.workdirectory/W43-MM2_B6_spw1_12M_spw1.n3.image/mask0 is already opened (is in the table cache)\n',
+   '2020-08-27 23:20:07\tSEVERE\ttclean::::@c34a-s3:MPIClient\tAn error occurred running task tclean.\n'])]
+```
+
+???
+```
+
+   '2020-09-03 16:07:39\tSEVERE\ttclean::MPICommandClient::command_response_handler_service::@c3a-s23:MPIClient+\tRuntimeError: Error initializing the Minor Cycle for /orange/adamginsburg/ALMA_IMF/2017.1.01
+355.L/imaging_results/G337.92_B3_spw2_12M_spw2.workdirectory/G337.92_B3_spw2_12M_spw2.n2 : Cannot open existing image : /orange/adamginsburg/ALMA_IMF/2017.1.01355.L/imaging_results/G337.92_B3_spw2_12M_spw2.
+workdirectory/G337.92_B3_spw2_12M_spw2.n2.mask : Error in opening Image : /orange/adamginsburg/ALMA_IMF/2017.1.01355.L/imaging_results/G337.92_B3_spw2_12M_spw2.workdirectory/G337.92_B3_spw2_12M_spw2.n2.mask
+\n',
+```
+
+
+
+How frequent are each of these errors?  In the last 7 days:
+```
+{'RuntimeError: Error in making PSF': 805,
+ 'Error in making PSF : Cannot open existing image :': 792,
+ 'RuntimeError: Error in Weighting : Table DataManager error: ': 1,
+ 'cannot be created; it is in use in another process': 1,
+ 'SEVERE error encountered: model column was not populated!Therefore, populated model column': 5,
+ 'Please set chanchunks=1 or choose chanchunks': 93,
+ 'There is a shape mismatch between existing images': 772,
+ 'RuntimeError: Error in running Minor Cycle : Error (Resource deadlock avoided)': 10,
+ 'Exception from task_tclean : Error in running Major Cycle : Cannot open existing image :': 4,
+ 'Exception Reported: Error (Resource deadlock avoided) when acquiring lock on ': 15,
+ 'RuntimeError: Error in running Major Cycle : Directory: ': 1,
+ 'RuntimeError: Error initializing the Minor Cycle': 30,
+ 'RuntimeError: Error (Resource deadlock avoided) when acquiring lock on': 9,
+ 'oom-kill event': 138,
+ 'Array has no elements': 56,
+ 'Exception from task_tclean : Invalid Image Parameter set': 5,
+ 'Exception from task_tclean : Invalid Deconvolver Parameter set : Mask image ': 1,
+ 'RuntimeError: Invalid Image Parameter set : Model': 8,
+ 'No work directory with at least ': 4,
+ 'RuntimeError: Restoration Error  : Error in copying internal T/F mask': 26,
+ 'Exception from task_tclean : Restoration Error  : Error in copying internal T/F mask : Invalid Table operation: SetupNewTable': 7,
+ 'Exception Reported: Binning accounting': 45}
+```
