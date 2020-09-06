@@ -61,7 +61,7 @@ workdirectory/G337.92_B3_spw2_12M_spw2.n2.mask : Error in opening Image : /orang
 
 
 
-How frequent are each of these errors?  In the last 7 days:
+How frequent are each of these errors?  In the last 7 days (Aug 31-Sep 6):
 ```
 {'RuntimeError: Error in making PSF': 805,
  'Error in making PSF : Cannot open existing image :': 792,
@@ -85,4 +85,30 @@ How frequent are each of these errors?  In the last 7 days:
  'RuntimeError: Restoration Error  : Error in copying internal T/F mask': 26,
  'Exception from task_tclean : Restoration Error  : Error in copying internal T/F mask : Invalid Table operation: SetupNewTable': 7,
  'Exception Reported: Binning accounting': 45}
+```
+
+In the last 2 days, which is "fresh" MPI-only runs (Sep5-6):
+```
+{'RuntimeError: Error in making PSF': 25,
+ 'Error in making PSF : Cannot open existing image :': 16,
+ 'RuntimeError: Error in Weighting : Table DataManager error: ': 0,
+ 'cannot be created; it is in use in another process': 0,
+ 'SEVERE error encountered: model column was not populated!Therefore, populated model column': 0,
+ 'Please set chanchunks=1 or choose chanchunks': 3,
+ 'There is a shape mismatch between existing images': 13,
+ 'RuntimeError: Error in running Minor Cycle : Error (Resource deadlock avoided)': 2,
+ 'Exception from task_tclean : Error in running Major Cycle : Cannot open existing image :': 0,
+ 'Exception Reported: Error (Resource deadlock avoided) when acquiring lock on ': 0,
+ 'RuntimeError: Error in running Major Cycle : Directory: ': 1,
+ 'RuntimeError: Error initializing the Minor Cycle': 1,
+ 'RuntimeError: Error (Resource deadlock avoided) when acquiring lock on': 4,
+ 'oom-kill event': 15,
+ 'Array has no elements': 21,
+ 'Exception from task_tclean : Invalid Image Parameter set': 1,
+ 'Exception from task_tclean : Invalid Deconvolver Parameter set : Mask image ': 1,
+ 'RuntimeError: Invalid Image Parameter set : Model': 9,
+ 'No work directory with at least ': 0,
+ 'RuntimeError: Restoration Error  : Error in copying internal T/F mask': 19,
+ 'Exception from task_tclean : Restoration Error  : Error in copying internal T/F mask : Invalid Table operation: SetupNewTable': 0,
+ 'Exception Reported: Binning accounting': 7}
 ```
