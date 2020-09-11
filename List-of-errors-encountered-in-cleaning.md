@@ -113,7 +113,9 @@ In the last 2 days, which is "fresh" MPI-only runs (Sep5-6):
  'Exception Reported: Binning accounting': 7}
 ```
 
-While running several manual tests investigating the beamsize issues: 
+While running several manual tests investigating the beamsize issues. 
+Exiting  CASA, deleting a junk .psf and starting again solved it  ...
+
 ```
 2020-09-11 22:27:51	SEVERE	tclean::task_tclean::	Exception from task_tclean : Error in making PSF : FiledesIO::read - incorrect number of bytes (6912 out of 16380) read for file /lustre/roberto/ALMA_IMF/lines/beam_tests/G010.62_B3_spw1.split.contsub.concat.rewt/table.f21_TSM1
 2020-09-11 22:27:53	SEVERE	tclean::::	An error occurred running task tclean.
